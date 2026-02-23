@@ -1,0 +1,13 @@
+run backend
+install requirement
+run api 
+```
+uvicorn api:app --reload
+```
+
+run frontend 
+```
+cd brain-tumor-frontend 
+npm i 
+npm run dev
+```
